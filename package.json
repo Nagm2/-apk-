@@ -1,0 +1,5 @@
+{"name":"pinapp","version":"1.0.0","private":true,
+"scripts":{"prep":"node scripts/setup.mjs && cap sync android"},
+"dependencies":{"@capacitor/android":"^6","@capacitor/core":"^6","@capacitor/filesystem":"^6","@capacitor/share":"^6","@capacitor-community/speech-recognition":"^6",
+"pdfjs-dist":"3.11.174","tesseract.js":"5.1.0","tesseract.js-core":"5.1.0","@tesseract.js-data/eng":"^1"},
+"devDependencies":{"@capacitor/cli":"^6","typescript":"^5"}}
